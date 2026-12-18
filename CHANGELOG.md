@@ -98,6 +98,8 @@
 
 ### Changes
 
+- Show JAR, WAR and EAR archive names in artifact inventory while preserving the ZIP member paths, stored identities and extraction workflow.
+
 - Reduce work when suggesting corrections for unknown CLI commands and client names.
 
 - MCP paging guidance shows how to import a saved Evidence bundle once and reuse its retained records across pages.
